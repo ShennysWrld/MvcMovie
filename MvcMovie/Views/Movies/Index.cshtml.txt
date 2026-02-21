@@ -1,0 +1,30 @@
+﻿@model IEnumerable<MvcMovie.Models.Movie>
+
+<h1>Movies</h1>
+
+<p>
+    <a href="/Movies/Create">Create New Movie</a>
+</p>
+
+<table border="1">
+
+<tr>
+    <th>Title</th>
+    <th>Release Date</th>
+    <th>Genre</th>
+    <th>Price</th>
+    <th>Rating</th>
+</tr>
+
+@foreach (var item in Model)
+{
+<tr>
+    <td>@item.Title</td>
+    <td>@item.ReleaseDate</td>
+    <td>@item.Genre</td>
+    <td>@item.Price</td>
+    <td>@item.Rating</td>
+</tr>
+}
+
+</table>
